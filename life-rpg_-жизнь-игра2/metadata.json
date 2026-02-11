@@ -1,0 +1,5 @@
+{
+  "name": "Life RPG: ЖИЗНЬ Игра ",
+  "description": "A gamified life-management application built on Octalysis framework and neuropsychology, featuring character progression across 9 life spheres, buffs/debuffs, and automated XP algorithms.",
+  "requestFramePermissions": []
+}
